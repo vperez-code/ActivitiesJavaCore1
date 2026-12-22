@@ -1,4 +1,4 @@
-package tasks;
+package tasks.task3;
 
 public class Person {
     private String Name;

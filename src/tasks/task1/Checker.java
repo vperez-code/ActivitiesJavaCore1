@@ -1,4 +1,4 @@
-package tasks;
+package tasks.task1;
 
 public class Checker {
     private int size;

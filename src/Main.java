@@ -1,5 +1,11 @@
 
-import tasks.*;
+import tasks.task1.Checker;
+import tasks.task2.Reverser;
+import tasks.task3.Person;
+import tasks.task4.Account;
+import tasks.task4.AccountService;
+import tasks.task4.AccountServiceImpl;
+import tasks.task4.User;
 
 //TIP To <b>Run</b> code, press <shortcut actionId="Run"/> or
 // click the <icon src="AllIcons.Actions.Execute"/> icon in the gutter.

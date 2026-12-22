@@ -1,4 +1,4 @@
-package tasks;
+package tasks.task4;
 
 public interface AccountService {
     Account createAccount(User owner);

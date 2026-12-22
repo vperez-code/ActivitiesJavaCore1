@@ -1,4 +1,4 @@
-package tasks;
+package tasks.task4;
 
 public class User {
     private long id;

@@ -1,4 +1,4 @@
-package tasks;
+package tasks.task2;
 
 public class Reverser {
     private String text;
